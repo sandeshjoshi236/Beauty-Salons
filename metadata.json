@@ -1,0 +1,6 @@
+{
+  "name": "Maison Lumière — Haute Coiffure & Beauty Atelier",
+  "description": "An international luxury beauty salon in Mayfair, London offering bespoke hair architecture, botanical color alchemy, and private suite rituals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
